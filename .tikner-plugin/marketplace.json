@@ -1,0 +1,20 @@
+{
+  "name": "thinkingagentslab-agent-skills",
+  "owner": {
+    "name": "Khalil Amdouni",
+    "email": "kamdouni@thinkingagentslab.com"
+  },
+  "metadata": {
+    "description": "Thinking Agents Lab example skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tikner-api",
+      "description": "Tikner API and SDK documentation skill",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/tikner-api"]
+    }
+  ]
+}
